@@ -1,10 +1,10 @@
 ![0xnija — Protocol Security](./banner.png)
 
-**[View security portfolio →](./PORTFOLIO.md)** · [Sherlock](https://audits.sherlock.xyz/watson/0xnija) · [Code4rena](https://code4rena.com/@0xnija) · [Cantina](https://cantina.xyz/u/0xnija)
+**[View my website →](https://0xnija.github.io/)** · [Full audit history](./PORTFOLIO.md) · [Sherlock](https://audits.sherlock.xyz/watson/0xnija) · [Code4rena](https://code4rena.com/@0xnija) · [Cantina](https://cantina.xyz/u/0xnija)
 
 I'm **0xnija**, an independent smart contract security researcher. I review lending markets, vaults, exchanges and blockchain clients across EVM networks and Solana.
 
-`Solidity` · `Rust` · `Go` · `TypeScript`
+`Solidity` · `Rust` · `Go` · `TypeScript` · `Lean 4`
 
 ## Track record
 
@@ -24,7 +24,22 @@ I'm **0xnija**, an independent smart contract security researcher. I review lend
 
 ## Private reviews
 
-I've completed **8 reviews through Sherlock Audit Engine**, including **Top 5** at Kamino MetaVault and **Top 10** at both Aero and Polygon Heimdall V2. I've also completed two independent reviews under NDA.
+I've completed **14 engagements through Sherlock Audit Engine**. The four listed below account for **44+ accepted findings**.
+
+| Engagement | Date | Scope | Result | Disclosure |
+| :--- | :--- | :--- | :--- | :--- |
+| **Kamino MetaVault** | Nov 2026 | Solana lending vaults · Rust | **Top 5** | Private |
+| **Uniswap** | Oct 2026 | AMM and exchange | **Top 10** | Public results |
+| **Aero** | Oct 2026 | DEX on Base · Solidity | **Top 8** | Public results |
+| **Polygon Heimdall V2** | Jul 2026 | Polygon client · Go | **Top 8** | Public results |
+
+I also completed **two independent reviews** under NDA in 2025 and 2026. Unpublished client reports remain confidential until clients authorize disclosure.
+
+## Formal verification & Lean 4
+
+I use Lean 4 to model protocol state transitions, formalize security invariants, and investigate complex vulnerabilities in smart contracts and blockchain systems. My workflow combines machine-checked proofs, bounded counterexample searches, and contract-level testing to uncover edge cases in authorization, accounting, arithmetic, and cross-chain interactions. I validate candidate findings against implementation behavior and document the assumptions and limitations of each verification result.
+
+`Lean 4` · `Formal verification` · `Invariant analysis` · `Counterexample search` · `Foundry`
 
 [Published findings](./PORTFOLIO.md#published-findings) · [All listed contests](./PORTFOLIO.md#contest-results) · [Private review history](./PORTFOLIO.md#private-reviews)
 
